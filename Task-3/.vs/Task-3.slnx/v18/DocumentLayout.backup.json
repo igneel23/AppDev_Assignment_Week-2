@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\App development assignment\\week-2\\program\\AppDevWeek-2\\Task-3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D05C1B0A-E3CB-4716-A74F-5F044B5A76A2}|Task-3\\Task-3.csproj|d:\\app development assignment\\week-2\\program\\appdevweek-2\\task-3\\task-3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D05C1B0A-E3CB-4716-A74F-5F044B5A76A2}|Task-3\\Task-3.csproj|solutionrelative:task-3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\App development assignment\\week-2\\program\\AppDevWeek-2\\Task-3\\Task-3\\Program.cs",
+              "RelativeDocumentMoniker": "Task-3\\Program.cs",
+              "ToolTip": "D:\\App development assignment\\week-2\\program\\AppDevWeek-2\\Task-3\\Task-3\\Program.cs*",
+              "RelativeToolTip": "Task-3\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T02:42:24.346Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
